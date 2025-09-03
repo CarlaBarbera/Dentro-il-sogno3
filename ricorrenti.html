@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sogni Ricorrenti – Dentro il Sogno</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body class="pagina-ricorrenti">
+
+  <!-- Navbar light (sempre gialla in Lucidi, ma qui azzurra) -->
+  <header class="navbar navbar-ricorrenti">
+    <a href="index.html" class="logo">
+        <img src="immagini/marchio.svg" alt="Logo">
+        <span>DENTRO IL SOGNO</span>
+      </a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="origini.html">Origini</a></li>
+        <li><a href="simboli.html">Simboli</a></li>
+        <li><a href="visione.html" class="active">Visione</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Ricorrenti -->
+  <section class="hero-ricorrenti">
+    <img src="immagini/ricorrenti.jpg" alt="Illustrazione sogni ricorrenti"/>
+  </section>
+
+  <!-- Contenuto Ricorrenti -->
+  <section class="contenuto-ricorrenti">
+    <h1>Sogni Ricorrenti</h1>
+    <blockquote>“Ancora quel sogno. Sempre quel luogo. Ma perché?”</blockquote>
+    
+    <p>I sogni ricorrenti sono quelli che si ripetono uguali o con variazioni, a volte per tutta la vita.
+       Sono segnali insistenti: ci portano sempre nello stesso luogo, davanti allo stesso simbolo.
+       Spesso nascondono paure irrisolte, conflitti, eventi traumatici non elaborati.
+       Anche se spiacevoli, possono essere una chiave preziosa per accedere alla parte più profonda di noi.
+       Ascoltare il loro messaggio può liberarci da schemi mentali rigidi.</p>
+  </section>
+
+  <!-- Sezione Interattiva Sogni Ricorrenti -->
+  <section class="ricorrenti-cards">
+    <div class="card">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="immagini/loopxric.svg" alt="Loop">
+          <h3>Loop</h3>
+        </div>
+        <div class="card-back">
+          <p>Quando torni sempre allo stesso punto nel sogno, come in un loop senza via d’uscita.</p>
+        </div>
+      </div>
+    </div>
+  
+    <div class="card">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="immagini/chiavexricorrenti.svg" alt="Chiave">
+          <h3>Chiave</h3>
+        </div>
+        <div class="card-back">
+          <p>Spesso simbolo di accesso a parti nascoste della psiche o porte che non riusciamo ad aprire nella vita reale.</p>
+        </div>
+      </div>
+    </div>
+  
+    <div class="card">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="immagini/orologioxricorrenti.svg" alt="Orologio">
+          <h3>Orologio</h3>
+        </div>
+        <div class="card-back">
+          <p>Il tempo che scorre o si ferma: indica ansia per scadenze o blocchi nel cambiamento.</p>
+        </div>
+      </div>
+    </div>
+  
+    <div class="card">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="immagini/casaxricorrenti.svg" alt="Casa">
+          <h3>Casa</h3>
+        </div>
+        <div class="card-back">
+          <p>La casa dei tuoi sogni riflette il tuo senso di sicurezza e di “casa interiore”.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  
+
+  <!-- Navigazione verso le altre tipologie -->
+  <div class="nav-sogni">
+    <a href="lucidi.html">Sogni Lucidi</a>
+    <a href="ricorrenti.html" class="active">Sogni Ricorrenti</a>
+    <a href="premonitori.html">Sogni Premonitori</a>
+    <a href="incubi.html">Incubi</a>
+  </div>
+
+  <!-- Footer light / ricorrenti -->
+  <footer class="footer footer-ricorrenti">
+    <p class="copyright">COPYRIGHT © DENTRO IL SOGNO</p>
+    <div class="footer-links">
+      <span>Quick Links</span>
+      <span>Contacts</span>
+      <span>Info</span>
+    </div>
+  </footer>
+
+  <script>
+    // Flip a click/tap + tastiera
+    document.querySelectorAll('.ricorrenti-cards .card').forEach(card => {
+      card.setAttribute('role','button');
+      card.setAttribute('tabindex','0');
+  
+      function toggle(){ card.classList.toggle('is-flipped'); }
+  
+      card.addEventListener('click', toggle);
+      card.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); }
+      });
+    });
+  </script>
+  
+
+</body>
+</html>
+
+
